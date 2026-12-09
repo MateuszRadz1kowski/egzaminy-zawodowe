@@ -1,0 +1,22 @@
+stworzenie obiektu Firma:
+    konstruktor:
+        protected pole tytul
+        protected pole liczba_wypozyczen
+        funkcja sprawdzajaca ilosc znakow tytulu
+        funkcja inicjalizujaca pole wartoscia pusta lub 0
+
+    metoda ustaw_tytul(tytul):
+        ustawienie tytulu na podany
+    metoda pobierz_tytul():
+        return this.tytul
+    metoda pobierz_liczbe_wypozyczen():
+        return this.liczba_wypozyczen
+    metoda inkrementuj_liczbe_wypozyczen():
+        this.liczba_wypozyczen +=1
+
+przypisanie do nowej zmiennej firma nowego obiektu firma
+uruchomienie metody firma.ustaw_tytul("tytul")
+uruchomienie i wyswietlenie w konsoli metody firma.pobierz_tytul()
+uruchomienie i wyswietlenie w konsoli metody firma.pobierz_liczbe_wypozyczen()
+uruchomienie metody firma.inkrementuj_liczbe_wypozyczen() i wyswietlenie w kosnoli metode this.pobierz_liczbe_wypozyczen
+by zobaczyc czy sie poprawnie zinkrementowalo
