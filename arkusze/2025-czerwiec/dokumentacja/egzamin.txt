@@ -1,0 +1,7 @@
+Nazwa systemu operacyjnego: Windows 10
+Nazwy środowisk programistycznych:
+  - Visual Studio Code
+  - Microsoft Visual Studio 2022
+Nazwy języków programowania:
+  - Python
+  - C#
