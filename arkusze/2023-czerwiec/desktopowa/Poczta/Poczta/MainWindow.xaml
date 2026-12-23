@@ -1,0 +1,34 @@
+﻿<Window x:Class="Poczta.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Poczta"
+        mc:Ignorable="d"
+        Title="Nadaj Przeszyłkę, PESEL: 00000000" Height="450" Width="800">
+    <Grid Margin="0,-25,0,0">
+        <GroupBox Header="Rodzaj przesyłki" Margin="80,76,528,217">
+            <StackPanel Margin="10">
+                <RadioButton x:Name="pocztowka" Content="Pocztówka" Margin="0,5"/>
+                <RadioButton x:Name="list" Content="List" Margin="0,5"/>
+                <RadioButton x:Name="paczka" Content="Paczka" Margin="0,5"/>
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Dane adresowe" Margin="449,76,79,167">
+            <StackPanel Margin="10">
+                <Label Content="Ulica z numerem" Width="234"/>
+                <TextBox TextWrapping="Wrap" Text="" Width="235"/>
+                <Label Content="Kod pocztowy" Width="234"/>
+                <TextBox x:Name="kodPocztowy" TextWrapping="Wrap" Text="" Width="235"/>
+                <Label Content="Miasto" Width="234"/>
+                <TextBox TextWrapping="Wrap" Text="" Width="236"/>
+            </StackPanel>
+
+        </GroupBox>
+        <Button Content="Sprawdź Cenę" HorizontalAlignment="Left" Margin="80,230,0,0" VerticalAlignment="Top" Width="192" Click="Button_Click"/>
+        <Image x:Name="zdjecie" HorizontalAlignment="Left" Height="105" Margin="80,280,0,0" VerticalAlignment="Top" Width="152" />
+        <TextBlock x:Name="cena" HorizontalAlignment="Left" Margin="237,295,0,0" TextWrapping="Wrap" Text="Cena: " VerticalAlignment="Top" FontWeight="Bold" FontSize="20"/>
+        <Button Content="Zatwierdź" HorizontalAlignment="Center" Margin="0,396,0,0" VerticalAlignment="Top" Width="640" Click="Button_Click_1"/>
+    </Grid>
+
+</Window>
