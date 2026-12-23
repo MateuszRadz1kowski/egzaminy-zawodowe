@@ -1,0 +1,52 @@
+﻿<Window x:Class="profilPracownika.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:profilPracownika"
+        mc:Ignorable="d"
+        Title="Dodaj pracownika" Height="450" Width="800">
+    <Grid Background="#B0C4DE">
+        <GroupBox Header="Dane pracownika" Margin="30,30,450,158">
+            <StackPanel Margin="10">
+
+                <StackPanel Orientation="Horizontal" Margin="0,10">
+                    <Label Content="Imię" Width="100"/>
+                    <TextBox x:Name="imie" Width="150"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,10">
+                    <Label Content="Nazwisko" Width="100"/>
+                    <TextBox x:Name="nazwisko" Width="150"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,10">
+                    <Label Content="Stanowisko" Width="100"/>
+                    <ComboBox x:Name="stanowisko" Width="150">
+                        <ComboBoxItem Content="Kierownik" TabIndex="1"/>
+                        <ComboBoxItem Content="Starszy programista" TabIndex="2"/>
+                        <ComboBoxItem Content="Młodszy programista" TabIndex="3"/>
+                        <ComboBoxItem Content="Tester" TabIndex="4"/>
+                    </ComboBox>
+                </StackPanel>
+
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Generowanie hasła" Margin="448,42,23,158">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,10">
+                    <Label Content="Ile znaków?" Width="100"/>
+                    <TextBox x:Name="ileZnakow" Width="150"/>
+                </StackPanel>
+                <StackPanel Height="83" Margin="0,30,0,0">
+                    <CheckBox x:Name="wielkie" Content="Małe i wielkie litery" Margin="10,10,0,0" IsChecked="True"/>
+                    <CheckBox x:Name="cyfry" Content="Cyfry" Margin="10,10,0,0"/>
+                    <CheckBox x:Name="specjalne" Content="Znaki specjalne" Margin="10,10,0,0"/>
+                </StackPanel>
+                <Button Content="Generuj hasło" Width="181" Margin="0,10,0,0" Background="#4682B4" Foreground="White" Click="GenerujHaslo"/>
+            </StackPanel>
+        </GroupBox>
+        <Button Content="Zatwierdź" HorizontalAlignment="Left" Margin="166,361,0,0" VerticalAlignment="Top" Width="486" Height="37" Background="#4682B4" Foreground="White" Click="Zatwierdz"/>
+
+    </Grid>
+</Window>

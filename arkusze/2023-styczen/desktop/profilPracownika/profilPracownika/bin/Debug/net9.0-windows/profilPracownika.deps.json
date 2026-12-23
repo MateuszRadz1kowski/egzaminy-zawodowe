@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "profilPracownika/1.0.0": {
+        "runtime": {
+          "profilPracownika.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "profilPracownika/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
