@@ -55,7 +55,7 @@ class Kosci
         liczbaInstancji++;
     }
 
-    public void rzucKoscia()
+    public void rzucKoscia()    
     {
         if (koscCzyDostepna)
         {

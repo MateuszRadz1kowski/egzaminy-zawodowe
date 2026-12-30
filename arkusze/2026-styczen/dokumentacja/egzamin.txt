@@ -1,0 +1,8 @@
+Nazwe systemu operacyjnego: Windows 10
+Nazwy sroodwisk programistycznych:
+  - MS Visual Studio
+  - Android Studio
+Nazwe emulatora dla aplikacji mobilnej: Android Studio
+Nazwy jezykow programowania:
+  - C#
+  - kotlin
