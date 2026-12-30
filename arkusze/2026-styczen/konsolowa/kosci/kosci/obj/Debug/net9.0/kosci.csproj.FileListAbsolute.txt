@@ -1,0 +1,15 @@
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\bin\Debug\net9.0\kosci.exe
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\bin\Debug\net9.0\kosci.deps.json
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\bin\Debug\net9.0\kosci.runtimeconfig.json
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\bin\Debug\net9.0\kosci.dll
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\bin\Debug\net9.0\kosci.pdb
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.AssemblyInfoInputs.cache
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.AssemblyInfo.cs
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.csproj.CoreCompileInputs.cache
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.sourcelink.json
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.dll
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\refint\kosci.dll
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.pdb
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\kosci.genruntimeconfig.cache
+C:\Users\radzi\Documents\GitHub\egzaminy-zawodowe-matura\arkusze\2026-styczen\konsolowa\kosci\kosci\obj\Debug\net9.0\ref\kosci.dll
