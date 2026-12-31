@@ -1,0 +1,8 @@
+nazwa systemu operacyjnego: Windows 10
+Nazwy srodowisk programistycznych:
+  - Visual Studio Code
+  - Android Studio
+Nazwe emulatora aplikacji mobilnek: Android Studio
+Nazwy użytych jezykow programowania:
+  - Python
+  - Kotlin
