@@ -8,7 +8,7 @@ pesel = input("Wpisz numer pesel: ")
 # zwracany typ i opis: <string>K jesli plec to kobieta, <string>M jesli plec to mężczyzna
 # autor: 00000000
 # ***********************************************
-def sprawdz_plec(pesel="55030101193"):
+def sprawdz_plec(pesel="90051512340 "):
   if(int(pesel[-2])%2==0):
     return "K"
   else:
